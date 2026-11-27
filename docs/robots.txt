@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/dubai-pest-control-pricing-municipality-guide-2/sitemap.xml
